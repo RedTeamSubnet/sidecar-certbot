@@ -72,7 +72,7 @@ git clone git@github.com:[OWNER]/sidecar-certbot.git
 cd sidecar-certbot
 ```
 
-Alternatively, download the source from the [**releases**](../sidecar-certbot/releases) page and extract it into your projects directory.
+Alternatively, download the source from the [**releases**](../../../sidecar-certbot/releases) page and extract it into your projects directory.
 
 ### 3. 🛠 Configure the environment
 
