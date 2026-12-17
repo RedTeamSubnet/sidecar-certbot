@@ -1,10 +1,6 @@
 # Sidecar Certbot
 
 [![MIT License](https://img.shields.io/badge/License-MIT-green.svg)](https://choosealicense.com/licenses/mit/)
-[![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/bybatkhuu/sidecar-certbot/2.build-publish.yml?logo=GitHub)](https://github.com/bybatkhuu/sidecar-certbot/actions/workflows/2.build-publish.yml)
-[![GitHub release (latest SemVer)](https://img.shields.io/github/v/release/bybatkhuu/sidecar-certbot?logo=GitHub)](https://github.com/bybatkhuu/sidecar-certbot/releases)
-[![Docker Image Version](https://img.shields.io/docker/v/bybatkhuu/certbot?sort=semver&logo=docker)](https://hub.docker.com/r/bybatkhuu/certbot/tags)
-[![Docker Image Size](https://img.shields.io/docker/image-size/bybatkhuu/certbot?sort=semver&logo=docker)](https://hub.docker.com/r/bybatkhuu/certbot/tags)
 
 This is a certbot docker image that can be used as a sidecar or standalone container to automatically obtain and renew TLS/SSL certificates from Let's Encrypt.
 
@@ -56,7 +52,6 @@ This is a certbot docker image that can be used as a sidecar or standalone conta
         - GCP credentials/service accounts - <https://cloud.google.com/iam/docs/service-accounts-create>
         - certbot-dns-google - <https://certbot-dns-google.readthedocs.io/en/stable>
 - Install [**docker** and **docker compose**](https://docs.docker.com/engine/install) in **server**
-    - Docker image: [**bybatkhuu/certbot**](https://hub.docker.com/r/bybatkhuu/certbot)
 
 For **DEVELOPMENT**:
 
@@ -70,14 +65,14 @@ mkdir -pv ~/workspaces/projects
 cd ~/workspaces/projects
 
 # HTTPS:
-git clone https://github.com/bybatkhuu/sidecar-certbot.git
+git clone https://github.com/[OWNER]/sidecar-certbot.git
 # Or SSH (development):
-git clone git@github.com:bybatkhuu/sidecar-certbot.git
+git clone git@github.com:[OWNER]/sidecar-certbot.git
 
 cd sidecar-certbot
 ```
 
-Alternatively, download the source from the [**releases**](https://github.com/bybatkhuu/sidecar-certbot/releases) page and extract it into your projects directory.
+Alternatively, download the source from the [**releases**](../sidecar-certbot/releases) page and extract it into your projects directory.
 
 ### 3. 🛠 Configure the environment
 
